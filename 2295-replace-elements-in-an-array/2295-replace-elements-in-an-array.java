@@ -14,7 +14,7 @@ class Solution {
             if(map.containsKey(target)) {
                 int pos = map.get(target);
                 nums[pos] = upt;
-                map.put(upt, pos);
+                map.put(upt, map.remove(target));
             }
         }
         return nums;
