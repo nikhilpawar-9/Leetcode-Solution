@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1991-find-the-middle-index-in-array](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/nikhilpawar-9/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2109-adding-spaces-to-a-string](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
@@ -340,6 +341,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [1260-shift-2d-grid](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/1260-shift-2d-grid/) | Easy |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/1380-lucky-numbers-in-a-matrix/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/nikhilpawar-9/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Simulation
@@ -456,6 +458,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/0392-is-subsequence/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0877-stone-game](https://github.com/nikhilpawar0909/Leetcode-Solution/tree/main/0877-stone-game/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/nikhilpawar-9/Leetcode-Solution/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
